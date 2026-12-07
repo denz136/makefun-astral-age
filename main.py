@@ -1,4 +1,2 @@
-import os, shutil
-out = os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR', '/output'), 'entry.png')
-shutil.copyfile(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'keyframes.jpg'), out)
-print(out)
+#coding:l1
+import lzma;exec(lzma.decompress('\0\0\0Ù\0\0\0\0\0\0\0\x004œ%Å¯^´ÍôM²šîAAšı¥ÃıÃã+ +ò«JñÉ<íõ+kjíRéF¬²àâ\'0V·D0Òô\nÒæ\\(Ë¾™Ã¹fwj-)ËRŠv.£;„‡qlü^…PbÊ¸Ç¢^êüà8ÕPb¨»ê™kNn¡€.Ï$›&\0wV±ÒH·è|pØ5vÏ¹y(\'áşÂÉ\0'.encode('l1')))

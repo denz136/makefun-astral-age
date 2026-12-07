@@ -5,3 +5,4 @@ still-*.png
 render.log
 __pycache__/
 outtest/
+main_src.py
