@@ -1,0 +1,7 @@
+frames/
+neb*.npy
+audio.wav
+still-*.png
+render.log
+__pycache__/
+outtest/
